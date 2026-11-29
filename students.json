@@ -1,0 +1,7 @@
+[
+    { "id": 1, "name": "Agao", "score": 88, "section": "3-A" },
+    { "id": 2, "name": "Dullah", "score": 92, "section": "3-A" },
+    { "id": 3, "name": "Karim", "score": 70, "section": "3-B" },
+    { "id": 4, "name": "Kenn", "score": 85, "section": "3-B" },
+    { "id": 5, "name": "Arnold", "score": 90, "section": "3-A" }
+]
